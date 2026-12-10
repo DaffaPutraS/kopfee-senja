@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact &amp; FAQ | Kopfee Senja</title>
+  <meta name="description" content="Hubungi Kopfee Senja untuk kritik, saran, kerja sama event, atau baca pertanyaan yang sering diajukan (FAQ) seputar pemesanan dan reservasi.">
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:title" content="Contact &amp; FAQ | Kopfee Senja">
+  <meta property="og:description" content="Kirim pertanyaan, kritik, atau pelajari cara pemesanan pick-up dan reservasi event di Kopfee Senja.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/contactus.png">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <!-- Stylesheet & Favicon -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo1.png" type="image/png">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Lewati ke konten utama</a>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Beranda Kopfee Senja">
+        <img src="images/logo1.png" alt="Logo Kopfee Senja" width="46" height="46">
+        <span>Kopfee Senja</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Navigasi utama">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="index.html#about" class="nav-link">About</a>
+        <a href="index.html#reservation" class="nav-link">Reservation</a>
+        <a href="#contactus" class="nav-link is-active" aria-current="page">Contact &amp; FAQ</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="order.html" class="btn btn--primary btn--sm nav-cta">Order Now</a>
+      </nav>
+
+      <button type="button" class="menu-toggle" id="menu-btn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="primary-nav">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- PAGE HERO -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Bantuan &amp; Informasi</span>
+        <h1>Hubungi kami &amp; FAQ</h1>
+        <p>
+          Punya kritik, saran, ide kolaborasi event, atau bingung cara pesan? Kirim pesan langsung atau cek jawaban cepat di bagian FAQ di bawah.
+        </p>
+      </div>
+    </section>
+
+    <!-- CONTACT US -->
+    <section class="section" id="contactus">
+      <div class="container">
+        <div class="split-form reveal">
+          <div class="split-form__visual">
+            <img src="images/contactus.png" alt="Ilustrasi layanan pelanggan Kopfee Senja" width="500" height="500">
+            <p class="split-form__note">
+              Kami biasanya membalas pesan maksimal dalam 1x24 jam di jam operasional (08.00 – 23.00 WIB).
+            </p>
+          </div>
+
+          <div class="form-card">
+            <h2 class="form-card__title">Kirim kritik, saran, atau pertanyaan</h2>
+            <p class="form-card__subtitle">Isi formulir di bawah dan kami akan membalas secepatnya.</p>
+
+            <form action="https://formspree.io/f/xlezkgwy" method="post" data-ajax-form>
+              <input type="hidden" name="form_type" value="Contact Us">
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="contact-name">Nama Lengkap</label>
+                  <input type="text" id="contact-name" name="contactname" class="form-input" required maxlength="60" placeholder="Nama kamu..." autocomplete="name">
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-phone">Nomor WhatsApp / HP</label>
+                  <input type="tel" id="contact-phone" name="contactnumber" class="form-input" required maxlength="16" pattern="[0-9+\-\s]{9,16}" placeholder="0812-3456-7890" autocomplete="tel">
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-email">Email</label>
+                  <input type="email" id="contact-email" name="contactemail" class="form-input" required maxlength="80" placeholder="nama@email.com" autocomplete="email">
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-date">Tanggal</label>
+                  <input type="date" id="contact-date" name="contactdate" class="form-input" required data-min-today>
+                </div>
+
+                <div class="form-field form-field--full">
+                  <label for="contact-message">Pesan</label>
+                  <textarea id="contact-message" name="textmessage" class="form-input" required placeholder="Tulis kritik, saran, atau pertanyaanmu di sini..."></textarea>
+                </div>
+              </div>
+
+              <div style="margin-top: 1.25rem;">
+                <button type="submit" class="btn btn--primary btn--full">
+                  <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+                  Kirim Pesan
+                </button>
+              </div>
+
+              <div class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--subtle" id="faq">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2 class="section-title">Pertanyaan yang sering ditanyakan</h2>
+          <p class="section-subtitle">
+            Informasi seputar pemesanan pick-up, pembayaran, hingga reservasi meja untuk acara.
+          </p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>
+              <span>Apa yang dimaksud dengan Pick Up Order?</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Jika memesan langsung di lokasi (offline), kamu bisa pesan lewat website atau datang ke kasir. Sedangkan jika memesan secara online melalui website, pesanan perlu diambil sendiri di store karena kami tidak menyediakan kurir antar pribadi (layanan antar hanya tersedia melalui aplikasi ojek online).
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Bagaimana cara pembayaran jika memesan lewat website?</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Pembayaran dilakukan langsung saat kamu mengambil pesanan di kasir. Begitu pesanan dikirim, barista kami akan menyiapkannya mendekati estimasi waktu pengambilan agar minuman dan makanan tetap hangat atau segar saat disajikan.
+              </p>
+              <p>
+                Jika tidak ada konfirmasi atau pembayaran dalam 30 menit setelah pesanan siap tanpa alasan jelas, pesanan akan dianggap batal.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Bagaimana cara memesan menu di Kopfee Senja?</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>Langkah memesan secara online lewat website:</p>
+              <ol>
+                <li>Buka halaman <a href="order.html" class="btn--ghost">Order Now</a>.</li>
+                <li>Gunakan filter kategori atau kolom pencarian untuk menemukan menu favoritmu.</li>
+                <li>Klik tombol <strong>+ Tambah</strong> pada menu yang diinginkan — total harga terhitung otomatis di keranjang.</li>
+                <li>Isi nama, nomor WhatsApp, dan waktu pengambilan pada formulir checkout.</li>
+                <li>Klik <strong>Kirim Pesanan</strong> (atau lanjut via WhatsApp) agar pesanan langsung kami proses.</li>
+              </ol>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Kapan saya perlu melakukan reservasi tempat?</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <p>
+                Reservasi sangat dianjurkan jika kamu datang berkelompok atau ingin mengadakan acara seperti ulang tahun, nobar, rapat, atau gathering komunitas. Dengan reservasi lebih awal, tim kami dapat menyiapkan ruangan dan tata letak sesuai kebutuhanmu.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Bagaimana alur reservasi meja atau event?</span>
+              <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+            </summary>
+            <div class="faq-answer">
+              <ol>
+                <li>Isi formulir reservasi di halaman <a href="index.html#reservation" class="btn--ghost">Home &rarr; Reservation</a>.</li>
+                <li>Tim kami mengecek ketersediaan ruang pada tanggal yang dipilih.</li>
+                <li>Kami akan menghubungi balik untuk konfirmasi data serta detail kebutuhan event.</li>
+                <li>Setelah jadwal disepakati, pemesan membayarkan uang muka (DP) sesuai kesepakatan.</li>
+                <li>Survei lokasi dan pelunasan dilakukan maksimal H-2 sebelum acara berlangsung.</li>
+              </ol>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img src="images/logo1.png" alt="Logo Kopfee Senja" width="46" height="46" loading="lazy">
+            <span>Kopfee Senja</span>
+          </a>
+          <p>
+            Kopi bergaya global dengan kehangatan budaya lokal. Ruang nyaman untuk semua komunitas di Depok.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Navigasi</h3>
+          <ul class="footer-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="order.html">Order Menu</a></li>
+            <li><a href="contact.html">Contact &amp; FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Jam &amp; Lokasi</h3>
+          <ul class="footer-list">
+            <li>
+              <span><i class="fa-regular fa-clock" aria-hidden="true"></i> Setiap hari, 08.00 – 23.00 WIB</span>
+            </li>
+            <li>
+              <a href="https://maps.google.com/?q=Depok+16425+Indonesia" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i> Depok, Jawa Barat — 16425
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Hubungi Kami</h3>
+          <ul class="footer-list">
+            <li>
+              <a href="mailto:kopfesenja@gmail.com">
+                <i class="fa-regular fa-envelope" aria-hidden="true"></i> kopfesenja@gmail.com
+              </a>
+            </li>
+            <li>
+              <a href="tel:+6281234567890">
+                <i class="fa-solid fa-phone" aria-hidden="true"></i> +62 812-3456-7890
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2022–2026 <strong>Kopfee Senja</strong>. All rights reserved.</p>
+        <p>Dibuat dengan hangat di Depok, Indonesia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
